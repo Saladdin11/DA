@@ -87,7 +87,7 @@ ON EmployeeDemographics1.EmployeeID = EmployeeSalary.EmployeeID
 ##LEFT OUTER JOIN   #Shows all data from the left table and anything else overlapping both tables 
 SELECT * 
 fROM [SQL tutorial].dbo.EmployeeDemographics1
-LEFTO OUTER JOIN  [SQL tutorial].dbo.EmployeeSalary 
+LEFT OUTER JOIN  [SQL tutorial].dbo.EmployeeSalary 
 ON EmployeeDemographics1.EmployeeID = EmployeeSalary.EmployeeID
 
 ##RIGHT OUTER JOIN        ##makes table 2 the main table in the results 
